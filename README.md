@@ -3,6 +3,11 @@
 A simple, responsive two-page marketing website for a **fictional HVAC company**,
 built with plain HTML and CSS (no build step, no dependencies).
 
+**🌐 Live site:** https://anthony59ruiz.github.io/two-page-site/
+
+Deployed automatically to GitHub Pages via [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml)
+on every push to `main`.
+
 > ⚠️ Summit Comfort is not a real business. All names, prices, reviews, phone
 > numbers, and addresses are fictional and for demonstration only.
 
